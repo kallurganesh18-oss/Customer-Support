@@ -1,0 +1,8 @@
+{
+  "name": "Customer Support Ticket Triage System",
+  "description": "AI-powered customer support ticket triage platform that classifies complaints, assigns P1–P4 priorities, analyzes sentiment, routes to support teams, and drafts human-reviewed responses using Gemini AI and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

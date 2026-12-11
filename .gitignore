@@ -1,0 +1,37 @@
+# Node.js / Frontend
+node_modules/
+build/
+dist/
+coverage/
+.vite/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# SQLite runtime database files (schema is tracked in database/schema.sql)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+*.sqlite
+*.sqlite3
+
+# Secrets & Environment Files (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+tests/evaluation_report.json

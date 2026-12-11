@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "customer": "Elena Vance",
+    "subject": "Critical data exposure in customer portal",
+    "message": "URGENT SECURITY ALERT: When I open my transaction history, I can see bank statements and home addresses belonging to other customers! Take the portal offline immediately!",
+    "expected_category": "Technical Support",
+    "expected_priority": "P1 - Critical",
+    "expected_sentiment": "Angry",
+    "expected_team": "Technical Team"
+  },
+  {
+    "id": 2,
+    "customer": "Marcus Chen",
+    "subject": "Unauthorized account takeover and withdrawal",
+    "message": "Someone hacked into my wallet account, changed my recovery email, and is trying to wire $3,500 out right now. I am completely locked out—freeze my account immediately!",
+    "expected_category": "Account Access",
+    "expected_priority": "P1 - Critical",
+    "expected_sentiment": "Angry",
+    "expected_team": "Account Support Team"
+  },
+  {
+    "id": 3,
+    "customer": "Priya Kapoor",
+    "subject": "Checkout API completely down for our store",
+    "message": "Your payment processing API has been returning 503 Service Unavailable for 100% of our e-commerce customers for the last 25 minutes. Every single order is failing!",
+    "expected_category": "Technical Support",
+    "expected_priority": "P1 - Critical",
+    "expected_sentiment": "Angry",
+    "expected_team": "Technical Team"
+  },
+  {
+    "id": 4,
+    "customer": "David Morales",
+    "subject": "Double charged $285 for subscription",
+    "message": "My credit card was billed $285 twice on the exact same day for my monthly plan. I cannot afford a duplicate charge sitting on my account—please fix this urgently.",
+    "expected_category": "Billing",
+    "expected_priority": "P2 - High",
+    "expected_sentiment": "Frustrated",
+    "expected_team": "Billing Team"
+  },
+  {
+    "id": 5,
+    "customer": "Sarah Jenkins",
+    "subject": "Locked out of business account — 2FA broken",
+    "message": "I have been unable to sign in all morning because your authenticator code keeps saying invalid even though my clock is synced. I need access to process today's client invoices.",
+    "expected_category": "Account Access",
+    "expected_priority": "P2 - High",
+    "expected_sentiment": "Frustrated",
+    "expected_team": "Account Support Team"
+  },
+  {
+    "id": 6,
+    "customer": "Tariq Al-Sayed",
+    "subject": "Express overnight order still missing",
+    "message": "I paid $35 extra for overnight delivery of presentation equipment needed for tomorrow morning, and tracking now says the package was misrouted to another state. This is unacceptable!",
+    "expected_category": "Orders & Shipping",
+    "expected_priority": "P2 - High",
+    "expected_sentiment": "Angry",
+    "expected_team": "Order Support Team"
+  },
+  {
+    "id": 7,
+    "customer": "Hannah Kim",
+    "subject": "Refund overdue by three weeks",
+    "message": "I returned a defective laptop three weeks ago and have written confirmation that your warehouse received it, yet my $1,150 refund still has not been issued to my card.",
+    "expected_category": "Refunds",
+    "expected_priority": "P2 - High",
+    "expected_sentiment": "Frustrated",
+    "expected_team": "Refund Team"
+  },
+  {
+    "id": 8,
+    "customer": "Liam O'Brien",
+    "subject": "Unexpected invoice after cancelling plan",
+    "message": "I cancelled my subscription two weeks ago and got a confirmation email, yet you still billed me $49.99 today. Please review my billing account and void this charge.",
+    "expected_category": "Billing",
+    "expected_priority": "P2 - High",
+    "expected_sentiment": "Frustrated",
+    "expected_team": "Billing Team"
+  },
+  {
+    "id": 9,
+    "customer": "Aisha Bello",
+    "subject": "Wrong item received in delivery",
+    "message": "I ordered a medium black winter coat (Order #90412), but the package that arrived today contains a small blue rain jacket. Please let me know how to exchange it for the right item.",
+    "expected_category": "Orders & Shipping",
+    "expected_priority": "P3 - Medium",
+    "expected_sentiment": "Frustrated",
+    "expected_team": "Order Support Team"
+  },
+  {
+    "id": 10,
+    "customer": "Kevin Park",
+    "subject": "Mobile app crashes when viewing receipts",
+    "message": "Whenever I tap on older order receipts from 2025 inside the Android app, the app closes unexpectedly. Everything else in the app seems to work fine.",
+    "expected_category": "Technical Support",
+    "expected_priority": "P3 - Medium",
+    "expected_sentiment": "Neutral",
+    "expected_team": "Technical Team"
+  },
+  {
+    "id": 11,
+    "customer": "Claire Dubois",
+    "subject": "Requesting refund for missing fast-food items",
+    "message": "Two milkshakes and a side of onion rings were left out of my delivery bag tonight. The rest of the food was fine, so I would just like a refund for the missing $14.50 worth of items.",
+    "expected_category": "Refunds",
+    "expected_priority": "P3 - Medium",
+    "expected_sentiment": "Frustrated",
+    "expected_team": "Refund Team"
+  },
+  {
+    "id": 12,
+    "customer": "Mateo Silva",
+    "subject": "Cannot figure out how to reset PIN",
+    "message": "I am trying to reset my 4-digit debit card PIN inside the mobile app, but I keep going in circles between Security and Card Controls and cannot find the right button. Could you guide me?",
+    "expected_category": "Account Access",
+    "expected_priority": "P3 - Medium",
+    "expected_sentiment": "Confused",
+    "expected_team": "Account Support Team"
+  },
+  {
+    "id": 13,
+    "customer": "Rebecca Walsh",
+    "subject": "Need copy of March invoice with VAT number",
+    "message": "Hello, our accounting department needs a revised PDF copy of Invoice #8821 showing our EU VAT registration number. No rush, anytime this week works.",
+    "expected_category": "Billing",
+    "expected_priority": "P3 - Medium",
+    "expected_sentiment": "Neutral",
+    "expected_team": "Billing Team"
+  },
+  {
+    "id": 14,
+    "customer": "Omar Hassan",
+    "subject": "Package tracking stuck for 5 days",
+    "message": "Hi, my standard shipping order #EC-31094 has not shown a tracking update since Monday. Could you check with the carrier to see if it is still on schedule?",
+    "expected_category": "Orders & Shipping",
+    "expected_priority": "P3 - Medium",
+    "expected_sentiment": "Confused",
+    "expected_team": "Order Support Team"
+  },
+  {
+    "id": 15,
+    "customer": "Nora Lindqvist",
+    "subject": "Partial refund calculation looks confusing",
+    "message": "I returned one of two shirts from a buy-one-get-one-50%-off promotion and got $18 back instead of $30. I am not sure how the promotional refund amount was calculated—could you explain?",
+    "expected_category": "Refunds",
+    "expected_priority": "P3 - Medium",
+    "expected_sentiment": "Confused",
+    "expected_team": "Refund Team"
+  },
+  {
+    "id": 16,
+    "customer": "Daniel Brooks",
+    "subject": "Do you offer vegetarian catering menus?",
+    "message": "Hi! We loved your food at our last office lunch. Do your downtown restaurants offer vegetarian catering platters for about 30 people next month?",
+    "expected_category": "Other",
+    "expected_priority": "P4 - Low",
+    "expected_sentiment": "Positive",
+    "expected_team": "General Support Team"
+  },
+  {
+    "id": 17,
+    "customer": "Mei Chen",
+    "subject": "Great app redesign — quick feature suggestion",
+    "message": "Just wanted to say the new dark mode and faster checkout flow look awesome! It would be great if we could also save multiple favorite delivery addresses in a future update.",
+    "expected_category": "Other",
+    "expected_priority": "P4 - Low",
+    "expected_sentiment": "Positive",
+    "expected_team": "General Support Team"
+  },
+  {
+    "id": 18,
+    "customer": "George Patel",
+    "subject": "Store holiday opening hours",
+    "message": "Hello, could you let me know what time your Midtown branch opens and closes on public holidays? I could not find holiday hours on the website.",
+    "expected_category": "Other",
+    "expected_priority": "P4 - Low",
+    "expected_sentiment": "Neutral",
+    "expected_team": "General Support Team"
+  },
+  {
+    "id": 19,
+    "customer": "Sofia Martinez",
+    "subject": "Question about international shipping destinations",
+    "message": "Hi there, do you currently ship online store orders to Portugal, and if so, approximately how many business days does standard delivery take?",
+    "expected_category": "Orders & Shipping",
+    "expected_priority": "P4 - Low",
+    "expected_sentiment": "Neutral",
+    "expected_team": "Order Support Team"
+  },
+  {
+    "id": 20,
+    "customer": "Ethan Cole",
+    "subject": "How do reward points work on gift cards?",
+    "message": "I am a little confused about the rewards FAQ—if I buy a digital gift card for a friend, do I earn loyalty points on that purchase, or does my friend earn them when redeeming it?",
+    "expected_category": "Other",
+    "expected_priority": "P4 - Low",
+    "expected_sentiment": "Confused",
+    "expected_team": "General Support Team"
+  }
+]
